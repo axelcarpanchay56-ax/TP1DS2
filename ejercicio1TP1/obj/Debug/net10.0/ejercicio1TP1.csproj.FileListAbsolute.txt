@@ -1,0 +1,14 @@
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\bin\Debug\net10.0\ejercicio1TP1.exe
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\bin\Debug\net10.0\ejercicio1TP1.deps.json
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\bin\Debug\net10.0\ejercicio1TP1.runtimeconfig.json
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\bin\Debug\net10.0\ejercicio1TP1.dll
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\bin\Debug\net10.0\ejercicio1TP1.pdb
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.AssemblyInfoInputs.cache
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.AssemblyInfo.cs
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.csproj.CoreCompileInputs.cache
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.dll
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\refint\ejercicio1TP1.dll
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.pdb
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ejercicio1TP1.genruntimeconfig.cache
+C:\Users\axelc\source\repos\ejercicio1TP1\ejercicio1TP1\obj\Debug\net10.0\ref\ejercicio1TP1.dll
